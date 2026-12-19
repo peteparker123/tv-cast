@@ -1,6 +1,10 @@
 # TV Cast
 
-Show your Android phone's screen on an Android TV using your phone's hotspot. The same APK works on both devices. You only need the phone and TV to cast.
+**Cast to your TV with just your phone and TV.** Many casting setups ask both devices to join an existing Wi-Fi network. With TV Cast, your phone creates the hotspot and shares its screen at the same time. Connect the TV to the phone's hotspot and start casting, with no separate router or extra phone needed.
+
+Scan the QR code on the TV to connect without typing an IP address or pairing code. The video and sound travel directly over your hotspot.
+
+**[Download TV Cast v0.2.2 for Android phone and Android TV](downloads/TV-Cast-v0.2.2.apk?raw=true)**
 
 ## How to cast
 
